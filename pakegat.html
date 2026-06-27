@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<!-- تحديد لغة واتجاه النص -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/stayl.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>صفحة الحزم</title>
+    <!-- عنوان الصفحة -->
+</head>
+
+<body>
+    <!-- بداية جسم الصفحة -->
+    <header class="main-header">
+        <!-- ترويسة الموقع -->
+        <div class="logo">Loving Homes</div>
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <button id="lang-toggle" aria-label="Toggle Language">العربية</button>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <nav class="main-nav">
+            <ul id="main-list">
+                <li><a href="index.html" data-translate="nav_home">الرئيسية</a></li>
+                <li><a href="about.html" data-translate="nav_about">من نحن</a></li>
+                <li><a href="pakegat.html" class="active" data-translate="nav_packages">الحزم</a></li>
+                <li><a href="services.html" data-translate="nav_services">الخدمات</a></li>
+                <li><a href="contact.html" data-translate="nav_contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- الجزء الرئيسي من الصفحة -->
+        <section class="pricing-section">
+            <div class="container">
+                <h2 class="section-title" data-translate="packages_page_title"> البعض من الحزمات</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3 data-translate="pkg_classic_title">الكلاسيكية</h3>
+                        <div class="price">*** <span data-translate="pkg_per_package">/الحزمة</span></div>
+                        <ul class="features-list">
+                            <li data-translate="pkg_classic_feat1">✅---المشي ثلاثة مرات/ممارسة ثلاثة انشطة يوميا</li>
+                            <li data-translate="pkg_classic_feat2">✅---حظيرة لعب داخلية</li>
+                            <li data-translate="pkg_classic_feat3">✅---منطقة لللاسترخاء</li>
+                            <li data-translate="pkg_classic_feat4">✅--- جلسة حلاقة وتنظيف</li>
+
+                        </ul>
+                        <a href="#" class="btn btn-outline" data-translate="pkg_choose">اختار الحزمة</a>
+                    </div>
+                    <div class="pricing-card popular">
+                        <div class="badge" data-translate="pkg_popular_badge">الاكثر طلبا</div>
+                        <h3 data-translate="pkg_premium_title">المميزة</h3>
+                        <div class="price">*** <span data-translate="pkg_per_package">/الحزمة</span></div>
+                        <ul class="features-list">
+                            <li data-translate="pkg_premium_feat1">✅---المشي اربعة مرات/ ممارسة اربعة انشطة يوميا</li>
+                            <li data-translate="pkg_premium_feat2">✅---مساحة عشب خاصة</li>
+                            <li data-translate="pkg_premium_feat3">✅---تحديثات/صور يومية</li>
+                            <li data-translate="pkg_premium_feat4">✅--- مكافات (على النحو المتفق عليه مع صاحب الحيوان الاليف)</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline" data-translate="pkg_choose">اختار الحزمة</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3 data-translate="pkg_day_title">اليوم</h3>
+                        <div class="price">*** <span data-translate="pkg_per_package">/الحزمة</span></div>
+                        <ul class="features-list">
+                            <li data-translate="pkg_day_feat1">✅---المشي مرتين يوميا</li>
+                            <li data-translate="pkg_day_feat2">✅--- منطقة لعب خارجية</li>
+                            <li data-translate="pkg_day_feat3">✅--- مسار الرشاقة</li>
+                            <li data-translate="pkg_day_feat4">✅--- حفر حفرة في الرمل</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline" data-translate="pkg_choose">اختار الحزمة</a>
+                    </div>
+                </div>
+                <h2 class="h2-about" data-translate="extra_pkg_title">الحزم الاضافية </h2>
+                <p class="pargraf-2" data-translate="extra_pkg_p">تتوفر حزم مخصصة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية. يجب على
+                    العملاء الاتصال بالشركة لترتيب أي حزم مخصصة.</p>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">Loving Homes</div>
+                    <p data-translate="footer_desc">اعتني في حيوانك الاليف </p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer_links_title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav_home">الرئيسية</a></li>
+                        <li><a href="about.html" data-translate="nav_about">من نحن</a></li>
+                        <li><a href="pakegat.html" data-translate="nav_packages">الحزم</a></li>
+                        <li><a href="services.html" data-translate="nav_services">الخدمات</a></li>
+                        <li><a href="contact.html" data-translate="nav_contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer_contact_title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>📍 hong kong</li>
+                        <li>📞 +852 123 45 678</li>
+                        <li>✉️ info@lovinghomes.com</li>
+                    </ul>
+                    <div class="social-media">
+                        <a class="Facebook" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="Twitter" href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="LinkedIn" href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="Instagram" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <strong>BTEC</strong>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+<!-- نهاية جسم الصفحة -->
+</html>

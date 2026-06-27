@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<!-- تحديد لغة واتجاه النص -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/stayl.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>الصفحة الرئيسية</title>
+    <!-- عنوان الصفحة -->
+</head>
+
+<body>
+    <!-- بداية جسم الصفحة -->
+    <header class="main-header">
+        <!-- ترويسة الموقع -->
+        <div class="logo">Loving Homes</div>
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <button id="lang-toggle" aria-label="Toggle Language">العربية</button>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>        
+        <nav class="main-nav">
+            
+<ul id="main-list">
+                <li><a href="index.html" class="active" data-translate="nav_home">الرئيسية</a></li>
+                <li><a href="about.html" data-translate="nav_about">من نحن</a></li>
+                <li><a href="pakegat.html" data-translate="nav_packages">الحزم</a></li>
+                <li><a href="services.html" data-translate="nav_services">الخدمات</a></li>
+                <li><a href="contact.html" data-translate="nav_contact">تواصل معنا</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+    <!-- نهاية الترويسة -->
+    <main>
+        <!-- الجزء الرئيسي من الصفحة -->
+        <section class="hero">
+            <!-- قسم البطل -->
+            <div class="main section-content">
+                <!-- محتوى القسم الرئيسي -->
+                <h1><span data-translate="hero_title_text">اعتني في حيوانك الاليف مع </span><span class="highlight">Loving Homes</span></h1>
+                <p data-translate="hero_desc">نحن لا نوفر مجرد مساحة للإقامة، بل نقدم وطناً ثانياً يمنح كلبك الراحة والأمان الذي يستحقه. انطلقنا من
+                    شغفنا العميق بالحيوانات الأليفة لنصمم فندقاً بمعايير عالمية في قلب هونج كونج، حيث نجمع بين الرعاية
+                    الصحية المحترفة، والترفيه اليومي، والبيئة الآمنة والمريحة. مهمتنا هي منحك راحة البال وأنت بعيد، مع
+                    ضمان أن أصدقاءنا الأوفياء يقضون وقتاً ممتعاً مليئاً بالحب والرعاية تحت إشراف متخصصين.</p>
+            </div>
+            <div class="cta-button">
+                <!-- أزرار الحث على اتخاذ إجراء -->
+                <a href="services.html" class="btn btn-primary" data-translate="btn_services">الخدمات </a>
+                <a href="about.html" class="btn btn-outline" data-translate="btn_about">من نحن </a>
+            </div>
+        </section>
+        <!-- نهاية قسم البطل -->
+        <section class="features">
+            <!-- قسم المميزات -->
+            
+            <div class="container">
+                <h2 class="section-title" data-translate="features_title">مميزاتنا</h2>
+                <div class="features-grid">
+                    <div class="card">
+                        <div class="icon">🐶</div>
+                        <h3 data-translate="feat_1_title">سرعة وكفاءة</h3>
+                        <p data-translate="feat_1_desc">نحن ندرك قيمة وقتك، لذا صممنا نظام حجز سريع يتيح لك تأمين مكان لكلبك خلال دقائق، مع ضمان
+                            تقديم رعاية احترافية فور وصوله.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">🐈‍⬛</div>
+                        <h3 data-translate="feat_2_title">خدمة احترافية</h3>
+                        <p data-translate="feat_2_desc">نحن نقدم خدمة رعاية احترافية تضمن راحة كلبك وصحةً وسعادةً، مع فريق من المتخصصين المدربين على
+                            أعلى مستويات الجودة.</p>
+
+                    </div>
+                    <div class="card">
+                        <div class="icon">🌐</div>
+                        <h3 data-translate="feat_3_title">الوصول العالمي</h3>
+                        <p data-translate="feat_3_desc">نحن نوفر خدمة رعاية متميزة على مستوى عالمي، مما يضمن أن حيوانك يحصل على أفضل الرعاية بغض
+                            النظر عن موقعه.</p>
+                    </div>
+                </div>
+            </div>
+        </section>        
+
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">Loving Homes</div>
+                    <p data-translate="footer_desc">اعتني في حيوانك الاليف  </p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer_links_title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav_home">الرئيسية</a></li>
+                        <li><a href="about.html" data-translate="nav_about">من نحن</a></li>
+                        <li><a href="pakegat.html" data-translate="nav_packages">الحزم</a></li>
+                        <li><a href="services.html" data-translate="nav_services">الخدمات</a></li>
+                        <li><a href="contact.html" data-translate="nav_contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer_contact_title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>📍 hong kong</li>
+                        <li>📞 +852 123 45 678</li>
+                        <li>✉️ info@lovinghomes.com</li>
+                    </ul>
+                    <div class="social-media">
+                        <a class="Facebook" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="Twitter" href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="LinkedIn" href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="Instagram" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <strong>BTEC</strong>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+<!-- نهاية جسم الصفحة -->
+</html>
